@@ -1,9 +1,10 @@
 node_modules/
-build/
-dist/
-coverage/
-data/
-.vercel/
+/build/
+/dist/
+/dev-dist/
+/coverage/
+/data/
+/.vercel/
 .DS_Store
 *.log
 .env
