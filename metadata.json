@@ -1,0 +1,6 @@
+{
+  "name": "SCAN-ESAI FISIKA KELAS X",
+  "description": "AI Smart Grading & Automatic Score Recorder untuk lembar jawaban esai Fisika Kelas X dengan OCR Gemini AI, sinkronisasi Google Sheets, narator suara Bahasa Indonesia, dan ekspor PDF.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
